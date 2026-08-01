@@ -1,0 +1,9 @@
+node_modules/
+.env
+build/
+android/
+dist/
+.cache/
+uploads/*
+!uploads/.gitkeep
+.DS_Store
